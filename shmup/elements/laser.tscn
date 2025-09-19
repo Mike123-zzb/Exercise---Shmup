@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://bkeh4sdwtqdd7"]
+
+[ext_resource type="Script" uid="uid://c51q1aegg3f6h" path="res://shmup/Script/laser.gd" id="1_x24qm"]
+[ext_resource type="Texture2D" uid="uid://c25xajmqjdig" path="res://resrouces/1/laserBlue11.png" id="2_4vl2t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xaaws"]
+size = Vector2(48, 46)
+
+[node name="Laser" type="RigidBody2D"]
+collision_layer = 2
+collision_mask = 2
+gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 2
+script = ExtResource("1_x24qm")
+shoot_speed = 750
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_xaaws")
+
+[node name="LaserBlue11" type="Sprite2D" parent="."]
+texture = ExtResource("2_4vl2t")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

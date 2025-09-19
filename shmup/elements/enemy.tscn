@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://cr1dqc77v24gt"]
+
+[ext_resource type="Script" uid="uid://cvio25lw7lf1f" path="res://shmup/Script/enemy.gd" id="1_gmp2e"]
+[ext_resource type="Texture2D" uid="uid://bgto0tjfkkmsq" path="res://resrouces/1/enemyRed5.png" id="2_cgcdo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gv2l1"]
+size = Vector2(66, 70)
+
+[node name="Enemy" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_gmp2e")
+move_dir = Vector2(0, 200)
+
+[node name="EnemyRed5" type="Sprite2D" parent="."]
+position = Vector2(3, -1)
+texture = ExtResource("2_cgcdo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_gv2l1")

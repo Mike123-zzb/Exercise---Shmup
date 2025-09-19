@@ -1,0 +1,85 @@
+[gd_scene load_steps=2 format=3 uid="uid://dq4u1qym85b18"]
+
+[ext_resource type="Texture2D" uid="uid://b0e7pw4w8gu4w" path="res://resrouces/1/blue.png" id="1_6hpdc"]
+
+[node name="BG" type="Node2D"]
+
+[node name="Blue" type="Sprite2D" parent="."]
+position = Vector2(129, 127)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue2" type="Sprite2D" parent="."]
+position = Vector2(386, 127)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue3" type="Sprite2D" parent="."]
+position = Vector2(640, 128)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue4" type="Sprite2D" parent="."]
+position = Vector2(896, 128)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue5" type="Sprite2D" parent="."]
+position = Vector2(1152, 128)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue6" type="Sprite2D" parent="."]
+position = Vector2(129, 127)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue7" type="Sprite2D" parent="."]
+position = Vector2(385, 127)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue8" type="Sprite2D" parent="."]
+position = Vector2(639, 128)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue9" type="Sprite2D" parent="."]
+position = Vector2(895, 128)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue10" type="Sprite2D" parent="."]
+position = Vector2(1151, 128)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue11" type="Sprite2D" parent="."]
+position = Vector2(129, 383)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue12" type="Sprite2D" parent="."]
+position = Vector2(385, 383)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue13" type="Sprite2D" parent="."]
+position = Vector2(639, 385)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue14" type="Sprite2D" parent="."]
+position = Vector2(895, 385)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue15" type="Sprite2D" parent="."]
+position = Vector2(1151, 385)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue16" type="Sprite2D" parent="."]
+position = Vector2(129, 640)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue17" type="Sprite2D" parent="."]
+position = Vector2(385, 640)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue18" type="Sprite2D" parent="."]
+position = Vector2(639, 642)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue19" type="Sprite2D" parent="."]
+position = Vector2(895, 642)
+texture = ExtResource("1_6hpdc")
+
+[node name="Blue20" type="Sprite2D" parent="."]
+position = Vector2(1151, 642)
+texture = ExtResource("1_6hpdc")

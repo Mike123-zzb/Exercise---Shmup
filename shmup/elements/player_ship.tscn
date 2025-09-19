@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3 uid="uid://bdd11oranyyjm"]
+
+[ext_resource type="Script" uid="uid://sspod78iu4pp" path="res://shmup/Script/player_ship.gd" id="1_dhmia"]
+[ext_resource type="PackedScene" uid="uid://bkeh4sdwtqdd7" path="res://shmup/elements/laser.tscn" id="2_umahm"]
+[ext_resource type="Texture2D" uid="uid://blq7qo8ixdlc6" path="res://resrouces/1/playerShip1_orange.png" id="2_yi5ph"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rnk46"]
+size = Vector2(72, 82)
+
+[node name="PlayerShip" type="CharacterBody2D"]
+script = ExtResource("1_dhmia")
+bullet_element = ExtResource("2_umahm")
+
+[node name="PlayerShip1Orange" type="Sprite2D" parent="."]
+texture = ExtResource("2_yi5ph")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_rnk46")

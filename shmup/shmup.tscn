@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3 uid="uid://bfwy5cft80778"]
+
+[ext_resource type="PackedScene" uid="uid://dq4u1qym85b18" path="res://shmup/elements/bg.tscn" id="1_26epq"]
+[ext_resource type="Script" uid="uid://cry6rin2ab8df" path="res://shmup/shmup.gd" id="1_rnk46"]
+[ext_resource type="PackedScene" uid="uid://bdd11oranyyjm" path="res://shmup/elements/player_ship.tscn" id="2_rnk46"]
+[ext_resource type="Script" uid="uid://3v1kgtr1g8fi" path="res://shmup/enemy_spawner.gd" id="4_rnk46"]
+[ext_resource type="AudioStream" uid="uid://dk8me5hahwj1u" path="res://resrouces/Bonus/sfx_laser1.ogg" id="5_nyak5"]
+
+[node name="Shmup" type="Node2D"]
+script = ExtResource("1_rnk46")
+
+[node name="BG" parent="." instance=ExtResource("1_26epq")]
+
+[node name="PlayerShip" parent="." instance=ExtResource("2_rnk46")]
+position = Vector2(603, 641)
+
+[node name="EnemySpawner" type="Timer" parent="."]
+wait_time = 0.5
+autostart = true
+script = ExtResource("4_rnk46")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1031.0
+offset_top = 20.0
+offset_right = 1152.0
+offset_bottom = 86.0
+theme_override_font_sizes/font_size = 60
+text = "0"
+
+[node name="SFXExplosion" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_nyak5")
+
+[connection signal="timeout" from="EnemySpawner" to="EnemySpawner" method="_on_timeout"]
